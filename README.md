@@ -7,15 +7,15 @@
 
 <h3>📝 About Me</h3>
 <p align="justify">
-  I’m an undergraduate student at <strong>Universitas Ciputra Surabaya</strong>, majoring in <strong>Information Systems for Business</strong>. I am highly passionate about the intersection of business, technology, and data, and how these three pillars can be integrated to create real-world impact.
+  I’m an undergraduate student at <strong>Universitas Ciputra Surabaya</strong>, majoring in <strong>Information Systems for Business</strong>. I am highly passionate about leveraging the intersection of business and technology to design digital solutions that create real-world impact.
 </p>
 
 <p align="justify">
-  Throughout my academic journey, I have actively contributed to various student event committees, taking on leadership and execution roles in <strong>Public Relations, Marketing, and Event Management</strong>. These experiences have allowed me to sharpen my skills in professional communication, strategic teamwork, and organizational management.
+  In my academic and organizational journey, I have actively led and collaborated within dynamic student teams. Managing roles in Public Relations and Event Management has sharpened my <strong>cross-functional communication, agile collaboration, and structured problem-solving skills</strong>—key traits that I consistently apply when working on collaborative tech and development projects.
 </p>
 
 <p align="justify">
-  As I continue to dive deeper into the world of information systems and technology, I am always excited to grow through hands-on technical experiences, cross-functional collaborations, and building meaningful connections.
+  As I continue to dive deeper into system analysis and digital product development, I am always excited to grow through hands-on technical experiences, hackathons, and building meaningful connections within the tech ecosystem.
 </p>
 
 <hr />
